@@ -1,5 +1,5 @@
 import sys
-import logging
+from src.logger import logging
 
 logging.basicConfig(level=logging.INFO)
 
@@ -31,3 +31,10 @@ class CustomException(Exception):
         return self.error_message
 
 
+if __name__ == "__main__":
+    try:
+        a = 1 / 0
+
+    except Exception as e:
+        logging.info("Divide by zero")
+        raise CustomException(e, sys)
