@@ -130,8 +130,7 @@ class DataTransformation:
 
             # Separate input and target features
             input_feature_train_df = train_df.drop(
-                columns=[target_column_name],
-                axis=1
+                columns=[target_column_name]
             )
 
             target_feature_train_df = train_df[
@@ -139,8 +138,7 @@ class DataTransformation:
             ]
 
             input_feature_test_df = test_df.drop(
-                columns=[target_column_name],
-                axis=1
+                columns=[target_column_name]
             )
 
             target_feature_test_df = test_df[
